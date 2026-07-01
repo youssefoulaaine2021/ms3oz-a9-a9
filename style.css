@@ -1,0 +1,229 @@
+/* ===========================
+   MS3OZ V2
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+    background:#050505;
+    color:white;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+}
+
+.background{
+    position:fixed;
+    inset:0;
+    background:
+        radial-gradient(circle at top,#00ff6620,transparent 40%),
+        radial-gradient(circle at bottom,#00ff6615,transparent 40%);
+    z-index:-1;
+}
+
+.container{
+
+    width:90%;
+    max-width:650px;
+
+    background:#111;
+
+    border:2px solid #00ff66;
+
+    border-radius:25px;
+
+    padding:50px;
+
+    text-align:center;
+
+    box-shadow:
+    0 0 20px #00ff6644,
+    0 0 60px #00ff6622;
+
+}
+
+.logo{
+
+    font-size:58px;
+
+    color:#00ff66;
+
+    margin-bottom:10px;
+
+    text-shadow:0 0 20px #00ff66;
+
+}
+
+.logo span{
+
+    color:white;
+
+}
+
+.subtitle{
+
+    color:#9d9d9d;
+
+    margin-bottom:35px;
+
+}
+
+input{
+
+    width:100%;
+
+    padding:18px;
+
+    font-size:18px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:15px;
+
+    margin-bottom:20px;
+
+    background:#1d1d1d;
+
+    color:white;
+
+}
+
+input:focus{
+
+    box-shadow:0 0 20px #00ff66;
+
+}
+
+button{
+
+    width:100%;
+
+    padding:18px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:#00ff66;
+
+    color:black;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    transform:scale(1.03);
+
+    box-shadow:0 0 20px #00ff66;
+
+}
+
+#result{
+
+    margin-top:35px;
+
+}
+
+@keyframes glow{
+
+    50%{
+
+        box-shadow:
+        0 0 35px #00ff66,
+        0 0 70px #00ff6633;
+
+    }
+
+}
+
+.container{
+
+    animation:glow 2s infinite;
+
+}
+#matrix{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    z-index:-2;
+}
+#bootScreen{
+    position:fixed;
+    inset:0;
+    background:black;
+    color:#00ff66;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+    font-family:monospace;
+}
+
+#bootScreen h1{
+    font-size:40px;
+    text-shadow:0 0 20px #00ff66;
+}
+
+#bootText{
+    margin-top:20px;
+    color:#9d9d9d;
+}
+/* ==========================
+   MATRIX BACKGROUND
+========================== */
+
+#matrix{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    z-index:-2;
+
+    opacity:.25;
+
+}
+/* ==========================
+   SCREEN SHAKE
+========================== */
+
+.shake{
+
+    animation:shake .5s;
+
+}
+
+@keyframes shake{
+
+    0%{transform:translate(0,0);}
+    20%{transform:translate(-5px,5px);}
+    40%{transform:translate(5px,-5px);}
+    60%{transform:translate(-5px,-5px);}
+    80%{transform:translate(5px,5px);}
+    100%{transform:translate(0,0);}
+
+}
